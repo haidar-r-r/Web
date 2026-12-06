@@ -1,39 +1,205 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style> 
-        h2{
+    <title>Haidar Ali | Home</title>
+
+    <style>
+
+        h2 {
             font-family: monospace;
             color: #3f09d5;
         }
-        body{
-            font-family:monospace;
+
+        body {
+            font-family: monospace;
         }
-        h1,h2,h3,h4,h5,h6{
+
+        h1,h2,h3,h4,h5,h6 {
             font-family: fantasy;
             color: purple;
         }
-        h5{
+
+        h5 {
             color: lavender;
         }
+
+        /* Navigation Bar */
+
+        nav {
+            background-color: purple;
+            padding: 15px;
+            text-align: right;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* Table CSS */
+
+        table {
+            border-collapse: collapse;
+            width: 380px;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th, td {
+            padding: 8px;
+        }
+
+        th {
+            background-color: green;
+            color: white;
+            font-weight: lighter;
+            text-align: center;
+        }
+
+        /* First Table */
+
+        .table1 {
+            margin-left: 20px;
+            margin-bottom: 40px;
+        }
+
+        /* Second Table */
+
+        .table2 {
+            margin-left: 20px;
+            margin-top: 20px;
+        }
+
     </style>
+
+    <link rel="shortcut icon" href="./images/Spiderman.webp" type="image/x-icon">
+
 </head>
+
 <body>
- Hey you
- <h1 style="color:#f70808; font-family: 'Courier New', Courier, monospace; font-size: 40px; text-decoration: underline;font-style: italic; "> I am Haidar Ali</h1>
- <h2> Doctor Strange</h2>
- <h3> Panther</h3>
- <h4> Captain America</h4>
- <h5> Captain Marvel</h5>
- <h6> Stark Industries</h6>
-<p >Haidar <br> Ali</p>
- 
-<a href="https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" target="_blank">
-    Avengers_Doomsday_poster 
-</a>
-<img src="./images/Captain_Marvel.jpeg" alt="" height="500" width="200" style="object-fit: contain;"> 
+
+    <!-- Navigation -->
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="aboutme.html">About Me</a>
+    </nav>
+
+    Hey you
+
+    <h1 style="color:#f70808; font-family: 'Courier New', Courier, monospace; font-size: 40px; text-decoration: underline;font-style: italic;">
+        I am Haidar Ali
+    </h1>
+
+    <h2>Doctor Strange</h2>
+    <h3>Panther</h3>
+    <h4>Captain America</h4>
+    <h5>Captain Marvel</h5>
+    <h6>Stark Industries</h6>
+
+    <p>Haidar <br> Ali</p>
+
+    <ul>
+        <li>Scarlet witch</li>
+    </ul>
+
+    <button>Press</button>
+
+
+    <!-- FIRST TABLE -->
+
+    <table class="table1">
+
+        <tr>
+            <th rowspan="2">SN</th>
+            <th colspan="2">Name</th>
+        </tr>
+
+        <tr>
+            <th>First Name</th>
+            <th>Second Name</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Adrew Garfield</td>
+            <td>Gwendolyne Maxine Stacy</td>
+        </tr>
+
+    </table>
+
+
+    <!-- SECOND TABLE -->
+
+    <table class="table2">
+
+        <tr>
+            <th>Sunday</th>
+            <td>1</td>
+            <td>8</td>
+        </tr>
+
+        <tr>
+            <th>Monday</th>
+            <td>2</td>
+            <td>9</td>
+        </tr>
+
+        <tr>
+            <th>Tuesday</th>
+            <td>3</td>
+            <td>10</td>
+        </tr>
+
+        <tr>
+            <th>Wednesday</th>
+            <td>4</td>
+            <td>11</td>
+        </tr>
+
+        <tr>
+            <th>Thursday</th>
+            <td>5</td>
+            <td>12</td>
+        </tr>
+
+        <tr>
+            <th>Friday</th>
+            <td>6</td>
+            <td>13</td>
+        </tr>
+
+        <tr>
+            <th>Saturday</th>
+            <td>7</td>
+            <td>14</td>
+        </tr>
+
+    </table>
+
+
+    <br>
+
+    <a href="https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" target="_blank">
+        Avengers_Doomsday_poster
+    </a>
+
+    <img src="./images/Captain_Marvel.jpeg"
+         alt="Captain Marvel"
+         height="500"
+         width="200"
+         style="object-fit: contain;">
+
 </body>
 </html>
